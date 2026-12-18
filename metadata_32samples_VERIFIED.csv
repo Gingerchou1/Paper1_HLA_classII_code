@@ -1,0 +1,33 @@
+"GSM","Case","dataset","group2","platform","condition","tissue","hormone","hormone_paper","hormone_source","condition_note"
+"GSM6605431","Case_5431","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605432","Case_5432","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605433","Case_5433","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605434","Case_5434","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605435","Case_5435","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605436","Case_5436","Huang2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605437","Case_5437","Huang2023","control_eutopic","NovaSeq6000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605438","Case_5438","Huang2023","control_eutopic","NovaSeq6000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605439","Case_5439","Huang2023","control_eutopic","NovaSeq6000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6605440","Case_5440","Huang2023","control_eutopic","NovaSeq6000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM7277296","Case_7296","Huang2023","control_eutopic","HiSeq2000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM7277297","Case_7297","Huang2023","control_eutopic","HiSeq2000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM7277298","Case_7298","Huang2023","control_eutopic","HiSeq2000","control","eutopic_endometrium","naive","naive","inferred (surgical, not explicitly stated)",NA
+"GSM6102534","Case_2534","Tan2022","control_eutopic","NovaSeq6000","control","eutopic_endometrium","naive","naive","confirmed: C03/E01 only naive in Tan cohort (Supp Table 1)",NA
+"GSM6102537","Case_2537","Tan2022","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","confirmed: C03/E01 only naive in Tan cohort (Supp Table 1)",NA
+"GSM6574528","Case_4528","Fonseca2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574539","Case_4539","Fonseca2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574542","Case_4542","Fonseca2023","EM_eutopic","NovaSeq6000","EM","eutopic_endometrium","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574519","Case_4519","Fonseca2023","ectopic_ovarian","NovaSeq6000","EM","ectopic_ovarian","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574525","Case_4525","Fonseca2023","ectopic_ovarian","NovaSeq6000","EM","ectopic_ovarian","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574537","Case_4537","Fonseca2023","ectopic_ovarian","NovaSeq6000","EM","ectopic_ovarian","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574510","Case_4510","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574511","Case_4511","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574520","Case_4520","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574523","Case_4523","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574530","Case_4530","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574541","Case_4541","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6690474","Case_0474","Fonseca2023","ectopic_peritoneal","NovaSeq6000","EM","ectopic_peritoneal","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)",NA
+"GSM6574518","Case_4518","Fonseca2023","peritoneum_NED","NovaSeq6000","EM_NED","peritoneum_NED","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)","EM patient, tissue without detectable lesion (Fonseca Table 1: Patient 8 Stage4, Patient 10 Stage4)"
+"GSM6574521","Case_4521","Fonseca2023","peritoneum_NED","NovaSeq6000","EM_NED","peritoneum_NED","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)","EM patient, tissue without detectable lesion (Fonseca Table 1: Patient 8 Stage4, Patient 10 Stage4)"
+"GSM6574529","Case_4529","Fonseca2023","peritoneum_NED","NovaSeq6000","EM_NED","peritoneum_NED","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)","EM patient, tissue without detectable lesion (Fonseca Table 1: Patient 8 Stage4, Patient 10 Stage4)"
+"GSM6574531","Case_4531","Fonseca2023","peritoneum_NED","NovaSeq6000","EM_NED","peritoneum_NED","naive","naive","confirmed: all Paper1 Fonseca patients No hormone use (Supp Table 2)","EM patient, tissue without detectable lesion (Fonseca Table 1: Patient 8 Stage4, Patient 10 Stage4)"

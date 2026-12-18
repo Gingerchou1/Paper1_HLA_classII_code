@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the cell-level annotations, please cite them as below."
+title: "Analysis code for: Donor-associated variation complicates interpretation of HLA class II expression in endometriosis single-cell data"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Lu
+    given-names: Shen-Yu
+    affiliation: "Institute of Molecular Medicine, National Tsing Hua University, Hsinchu, Taiwan"
+  - family-names: Chou
+    given-names: Ya-Ching
+    affiliation: "Institute of Molecular Medicine, National Tsing Hua University, Hsinchu, Taiwan"
+abstract: >-
+  R and Python scripts and cell-level annotations for a donor-level reanalysis of
+  HLA class II expression in public single-cell RNA-seq data of eutopic endometrium
+  (GSE214411, GSE179640, GSE213216), with external datasets (GSE130435, GSE203191),
+  an independent cohort (GSE266265) and an in-silico read-assignment simulation
+  based on IPD-IMGT/HLA release 3.66.0.
+keywords:
+  - endometriosis
+  - single-cell RNA-seq
+  - HLA class II
+  - macrophages
+  - pseudobulk
+  - reference bias
