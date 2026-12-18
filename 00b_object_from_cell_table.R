@@ -6,7 +6,7 @@
 ## used for all analyses: identical cells, genes and counts (see README).
 ##
 ## Inputs
-##   data/paper1_cells.csv.gz   one row per cell: cell name, sample (GSM), dataset,
+##   paper1_cells.csv.gz        one row per cell: cell name, sample (GSM), dataset,
 ##                              sample group, clusters, labels, UMAP coordinates
 ##   P1_DATA                    folder with GSE214411/, GSE179640/, GSE213216/ as
 ##                              downloaded from GEO (layout below)
@@ -88,8 +88,8 @@ build_paper1_object <- function(cells, data_dir) {
 }
 
 ## ---- run ----------------------------------------------------------------------
-data_dir <- Sys.getenv("P1_DATA", "data/GEO")
-cells <- read.csv(Sys.getenv("P1_CELLS", "data/paper1_cells.csv.gz"), stringsAsFactors = FALSE, check.names = FALSE)
+data_dir <- Sys.getenv("P1_DATA", "GEO")
+cells <- read.csv(Sys.getenv("P1_CELLS", "paper1_cells.csv.gz"), stringsAsFactors = FALSE, check.names = FALSE)
 obj <- build_paper1_object(cells, data_dir)
 dir.create("objects", showWarnings = FALSE)
 saveRDS(obj, file.path("objects", "paper1_immune_annotated.rds"))

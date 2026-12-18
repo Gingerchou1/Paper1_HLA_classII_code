@@ -7,20 +7,20 @@
 ## parameters. It is a record of the procedure. scDblFinder, Harmony and the
 ## clustering steps are stochastic, so a re-run may not reproduce the same cells,
 ## cluster numbers or labels. To obtain the analysed object exactly, use
-## 00b_object_from_cell_table.R with data/paper1_cells.csv.gz.
+## 00b_object_from_cell_table.R with paper1_cells.csv.gz.
 ##
 ## Seurat 5.5.1, SeuratObject 5.4.0, harmony 2.0.5, scDblFinder 1.26.7, R 4.6.1.
 ## =============================================================================
 
 BASE <- Sys.getenv("PAPER1_BASE", ".")
-DATA <- Sys.getenv("P1_DATA", "data/GEO")
+DATA <- Sys.getenv("P1_DATA", "GEO")
 setwd(BASE)
 suppressPackageStartupMessages({
   library(Seurat); library(dplyr); library(Matrix); library(harmony)
   library(scDblFinder); library(SingleCellExperiment)
 })
 dir.create("objects", showWarnings = FALSE)
-meta32 <- read.csv("data/metadata_32samples_VERIFIED.csv")   # 32 samples: GSM, Case, dataset, group2, condition, platform, hormone
+meta32 <- read.csv("metadata_32samples_VERIFIED.csv")   # 32 samples: GSM, Case, dataset, group2, condition, platform, hormone
 
 ## ---- Step 1. Per-sample QC and doublet removal ---------------------------------
 qc_sample <- function(mat, gsm, cell_prefix) {

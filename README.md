@@ -4,7 +4,7 @@ Code and cell-level annotations for the reanalysis of public single-cell RNA-seq
 (Huang2023, Tan2022, Fonseca2023), the external datasets GSE130435 and GSE203191, the independent cohort
 GSE266265, and the in-silico read-assignment simulation.
 
-Scripts are deposited as they were run. File names are the ones used during the analysis; comments and console
+All files are in the top folder of the repository. Scripts are deposited as they were run. File names are the ones used during the analysis; comments and console
 messages are partly in Chinese. Paths default to the authors' machine (`/Users/ycchou/Documents/scRNA`); most
 scripts read the base folder from the environment variable `PAPER1_BASE`.
 
@@ -21,8 +21,8 @@ scripts read the base folder from the environment variable `PAPER1_BASE`.
 | IPD-IMGT/HLA | release 3.66.0 | simulation (Table S5) |
 | Ensembl gene annotation | releases 93 and 98 (Cell Ranger references) | Table S2, simulation |
 
-`data/metadata_32samples_VERIFIED.csv` lists the 32 samples with dataset, sample group, platform and hormone status.
-`data/paper1_cells.csv.gz` has one row per analysed immune cell (58,956 cells): cell name, sample (GSM), dataset,
+`metadata_32samples_VERIFIED.csv` lists the 32 samples with dataset, sample group, platform and hormone status.
+`paper1_cells.csv.gz` has one row per analysed immune cell (58,956 cells): cell name, sample (GSM), dataset,
 sample group, QC metrics, cluster (resolution 0.6), original label (`immune_subtype`), final label (`lineage_v2`)
 and UMAP coordinates.
 
@@ -30,30 +30,30 @@ and UMAP coordinates.
 
 All analyses start from `objects/paper1_immune_annotated.rds`.
 
-- `R/00_object/00b_object_from_cell_table.R` rebuilds it from the GEO count matrices and `data/paper1_cells.csv.gz`.
+- `00b_object_from_cell_table.R` rebuilds it from the GEO count matrices and `paper1_cells.csv.gz`.
   Checked on 2026-12-17 against the object used for all analyses: the same 58,956 cells and 35,520 genes,
   identical UMI counts (202,722,112 in total; no cell–gene value differs) and identical normalized values,
   QC metrics and labels.
-- `R/00_object/00a_build_object_console_record.R` records how the object was first built (per-sample QC and
+- `00a_build_object_console_record.R` records how the object was first built (per-sample QC and
   scDblFinder, Harmony integration of 233,726 cells, selection of immune clusters, re-clustering and annotation).
   These steps were run interactively in the R console; scDblFinder, Harmony and clustering are stochastic, so a
   re-run may not give identical cells or cluster numbers.
 
 ## Run order
 
-1. `R/00_object/00b_object_from_cell_table.R`
-2. `R/01_discovery/v33_paper1_fig2_patch.R` — main analysis (sections 1–7). Then, in the same R session:
+1. `00b_object_from_cell_table.R`
+2. `v33_paper1_fig2_patch.R` — main analysis (sections 1–7). Then, in the same R session:
    `v33d_supp_figs.R`, `v17c_macrophage_pca.R`, `v17f_assembly.R`, `v17g_fixes.R`.
    `v17b_patch.R` reads the tables written by the main script from `SUBMISSION_7v6/v17_outputs`; the v33 main
    script writes to `SUBMISSION_7v6/v33_outputs`, so point one of them at the other folder.
    `v12_fill_values.R` (macrophage DE re-run and GO enrichment) and `paper1_figS1_qc.R` run on their own.
-3. External datasets: `R/02_external/gse130435_validation.R`, `gse203191_inspect.R` (write the per-gene,
+3. External datasets: `gse130435_validation.R`, `gse203191_inspect.R` (write the per-gene,
    pseudobulk and module-score tables to `supplementary/`), then `v17e_external.R` and `v17h_figure5.R`.
 4. Independent cohort and molecular cycle phase: `paper2_s2a_endoatlas_probe.R` (extracts counts and metadata
    from `GSE266265_EndoAtlas.rds`), `paper2_s1_endothelial_triage.R` (Huang2023 counts and compartment annotation
    used for macrophage re-identification), then `paper1_extra_checks.R` (part A, GSE266265; part B, marker-based
    cycle phase) and `make_fig6.R`.
-5. Simulation (`python/`): `hla_tools.py build-panel`, `simulate` and `sim-summary` produce the per-sequence files
+5. Simulation (Python): `hla_tools.py build-panel`, `simulate` and `sim-summary` produce the per-sequence files
    `insilico_allele_e93.tsv` and `insilico_allele_e98.tsv`; `make_s5.py e93=insilico_allele_e93.tsv
    e98=insilico_allele_e98.tsv` writes Table S5; `hla_tools.py cmp-gtf` writes Table S2.
    Settings: 60 reads of 150 nt per sequence, read start 350 ± 120 nt upstream of the 3′ end, 0.2% base errors,
@@ -78,10 +78,10 @@ All analyses start from `objects/paper1_immune_annotated.rds`.
 | Fig. S6 | `v33_paper1_fig2_patch.R` §7 |
 | Fig. S7 | `v17e_external.R` |
 | Table S1 | `v33_paper1_fig2_patch.R` §6 (count-based markers, cDC-only HLA-DQA2 share) |
-| Table S2 | `python/hla_tools.py cmp-gtf` |
+| Table S2 | `hla_tools.py cmp-gtf` |
 | Table S3 | `v33_paper1_fig2_patch.R` §3 |
 | Table S4 | `v17b_patch.R` |
-| Table S5 | `python/make_s5.py` |
+| Table S5 | `make_s5.py` |
 | Table S6 | `v33_paper1_fig2_patch.R` §1 |
 | Table S7 | `v17g_fixes.R` (unfiltered macrophage results, including CIITA) |
 | Table S8 | `v12_fill_values.R` §9 |
