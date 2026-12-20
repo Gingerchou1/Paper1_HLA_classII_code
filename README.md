@@ -94,7 +94,9 @@ All analyses start from `objects/paper1_immune_annotated.rds`.
 
 - `v33_paper1_fig2_patch.R` supersedes `v17_paper1B_analysis_FIXED.R`: cycle phase of N3 (GSM6605439) set to
   proliferative as in GEO, the phase-subset analysis removed, the cDC-only HLA-DQA2 share added, and figure labels
-  changed from reads to UMIs/counts. Other numbers are unchanged.
+  changed from reads to UMIs/counts. Other numbers are unchanged. In release v1.0.2 the label of the four Fonseca2023
+  peritoneal samples recorded in GEO as "No endometriosis detected" was changed from "no visible lesion" to
+  "no endometriosis detected" (Fig. 1D, Fig. S2); no numbers changed.
 - `v33d_supp_figs.R` is `v17d_supp_figs.R` with the Fig. S5A axis title changed to UMIs and the dplyr verbs
   written with their namespace (`dplyr::count` is masked by `matrixStats::count` when that package is attached later).
 - `v17e_external.R` is the corrected version of 2026-11-01 13:48 (namespaced dplyr verbs).

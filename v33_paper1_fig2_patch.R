@@ -9,6 +9,8 @@
 ##  6. Figure 4：HLA-DQA2 旁系基因 reads 分配；Table S6 模型比較
 ##  7. Figure S6：IFN-γ；Table S5 基因型代理欄位
 ## 只讀取物件；輸出到 SUBMISSION_7v6/v33_outputs/（不覆寫既有檔案）。
+## v1.0.2 修改（2026-12-19）：Fonseca2023 四個 GEO 標為「No endometriosis detected」的腹膜樣本，圖標籤由
+##   "no visible lesion" 改為 "no endometriosis detected"（Figure 1D、Fig. S2；數值不變）。
 ## v33 修改（2026-12-17）：Figure 4A 縱軸與 4D 圖例、Table S6 模型名稱改用 UMI／counts 用詞（數值不變）。
 ## v31 修改（2026-12-16）：N3 週期依 GEO 改為 proliferative；Figure 2C 刪除「Known cycle phase」列
 ##   （有週期標籤的 donor 即 NovaSeq 10 位）；第 6 段加印只用 cDC 定義的 HLA-DQA2 share／status。
@@ -75,7 +77,7 @@ pal_lin <- c(CD4_T = "#008300", CD8_T = "#1baf7a", Treg = "#9bbb2e", NK = "#0b72
 pal_ds <- c(Huang2023 = "#2a78d6", Tan2022 = "#eb6834", Fonseca2023 = "#1baf7a")
 tissue_label <- c(control_eutopic = "Control\neutopic", EM_eutopic = "Endometriosis\neutopic",
                   ectopic_ovarian = "Ovarian\nlesion", ectopic_peritoneal = "Peritoneal\nlesion",
-                  peritoneum_NED = "Peritoneum,\nno visible lesion")
+                  peritoneum_NED = "Peritoneum, no\nendometriosis detected")
 col_grp <- c(Control = "#5DADE2", Endometriosis = "#E74C3C")
 shape_plat <- c("NovaSeq 6000" = 21, "HiSeq 2000" = 24)
 theme_pub <- theme_bw(base_size = 10) +

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or the cell-level annotations, please cite them as below."
 title: "Analysis code for: Donor-associated variation complicates interpretation of HLA class II expression in endometriosis single-cell data"
 type: software
-version: 1.0.1
+version: 1.0.2
 license: MIT
 authors:
   - family-names: Lu
